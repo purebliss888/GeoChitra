@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Picture frame (white border) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,46 H72 A4,4 0 0 1 76,50 V72 A4,4 0 0 1 72,76 H30 A4,4 0 0 1 26,72 V50 A4,4 0 0 1 30,46 Z" />
+
+    <!-- Picture content, clipped to inner rounded rectangle -->
+    <group>
+        <clip-path android:pathData="M30,48 H72 A2,2 0 0 1 74,50 V72 A2,2 0 0 1 72,74 H30 A2,2 0 0 1 28,72 V50 A2,2 0 0 1 30,48 Z" />
+
+        <!-- Sky -->
+        <path
+            android:fillColor="#81D4FA"
+            android:pathData="M28,48 H74 V74 H28 Z" />
+
+        <!-- Sun -->
+        <path
+            android:fillColor="#FFCA28"
+            android:pathData="M33,56 A4,4 0 1 0 41,56 A4,4 0 1 0 33,56 Z" />
+
+        <!-- Back mountain -->
+        <path
+            android:fillColor="#607D8B"
+            android:pathData="M28,70 L40,58 L48,66 L56,54 L74,72 V74 H28 Z" />
+
+    </group>
+
+    <!-- Pin ground shadow -->
+    <path
+        android:fillColor="#40000000"
+        android:pathData="M62,73 A6,1.3 0 1 0 74,73 A6,1.3 0 1 0 62,73 Z" />
+
+    <!-- Location pin: top above picture, tip inside picture's bottom-right -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M68,72 C66,66 55,50 55,36 A13,13 0 0 1 81,36 C81,50 70,66 68,72 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round" />
+
+    <!-- Pin inner hole -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62.5,36 A5.5,5.5 0 1 0 73.5,36 A5.5,5.5 0 1 0 62.5,36 Z" />
+</vector>

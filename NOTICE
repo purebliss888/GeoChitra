@@ -1,0 +1,31 @@
+GeoChitra
+Copyright 2026 GeoChitra Contributors
+
+Licensed under the Apache License, Version 2.0.
+See the LICENSE file in the root directory for the full license text.
+
+----------------
+
+THIRD-PARTY NOTICES
+
+This application uses various AndroidX and Jetpack libraries maintained by the Android Open 
+Source Project, including but not limited to, AndroidX Core KTX, AndroidX Activity Compose, 
+AndroidX Navigation Compose, AndroidX CameraX, AndroidX ExifInterface, AndroidX Fragment, 
+AndroidX Lifecycle Runtime KTX, Jetpack Compose UI, Jetpack Compose Foundation, Jetpack Compose 
+Animation, Jetpack Compose Graphics, Jetpack Compose Layout, and Material 3. These components 
+are licensed under the Apache License, Version 2.0.
+
+This application uses ZXing (Zebra Crossing) Core, which is licensed under the Apache License,
+Version 2.0. Copyright (c) 2007-2026 ZXing authors.
+
+This application uses Google Play services (Location), which is provided by Google and subject to
+the Google APIs Terms of Service and the Android Software Development Kit License Agreement.
+
+Full text of the Apache License, Version 2.0 is available at:
+https://www.apache.org/licenses/LICENSE-2.0.txt
+
+
+Project source:
+https://android.googlesource.com/platform/frameworks/support/
+
+Transitive dependencies retain their own upstream copyright and license notices.
